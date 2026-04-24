@@ -16,7 +16,7 @@
 - [Konfiguration](#-konfiguration)
 - [Fehlerbehandlung](#-fehlerbehandlung)
 - [Entwicklung](#-entwicklung)
-- [Lizenz](#-lizenz)
+
 
 ---
 
@@ -479,34 +479,3 @@ do {
 ```
 
 ---
-
-## 👨‍💻 Entwicklung
-
-### Voraussetzungen
-
-**Swift Entwicklung:**
-- macOS 12.0+
-- Xcode 14.0+
-- Swift 5.7+
-
-
-### Tests ausführen
-
-```bash
-# Swift Tests
-cd duesk-swift
-swift test
-
-
-### Build für Produktion
-
-```bash
-# iOS App (IPA)
-xcodebuild -scheme Duesk -configuration Release archive
-
-# macOS App (APP)
-xcodebuild -scheme Duesk -configuration Release build
-
-# Java JAR
-mvn clean package
-```
